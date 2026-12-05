@@ -29,7 +29,7 @@
 
 ### Поминати испити
 
-<img src="screenshots/past_exams.png" width="300">
+<img src="screenshots/past_exams.png.png" width="300">
 
 ### Претстојни испити
 
@@ -37,8 +37,8 @@
 
 ### Детали за поминат испит
 
-<img src="screenshots/past_exam_details.png" width="300">
+<img src="screenshots/exam_details.png" width="300">
 
 ### Детали за претстоен испит
 
-<img src="screenshots/exam_details.png" width="300">
+<img src="screenshots/exam_detailss.png" width="300">

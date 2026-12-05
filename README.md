@@ -29,11 +29,11 @@
 
 ### Поминати испити
 
-<img src="screenshots/past_exams.png.png" width="300">
+<img src="screenshots/past_examms.png" width="300">
 
 ### Претстојни испити
 
-<img src="screenshots/upcoming_exams.png" width="300">
+<img src="screenshots/upcoming_examss.png" width="300">
 
 ### Детали за поминат испит
 

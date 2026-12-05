@@ -22,7 +22,7 @@ class ExamCard extends StatelessWidget {
         '${exam.dateTime.hour.toString().padLeft(2, '0')}:${exam.dateTime.minute.toString().padLeft(2, '0')}';
 
     return Card(
-      color: isPast ? Colors.grey.shade200 : Colors.blue.shade50,
+      color: isPast ? Colors.red.shade100 : Colors.blue.shade200,
       elevation: 3,
       margin: const EdgeInsets.symmetric(
         horizontal: 16,
@@ -72,7 +72,7 @@ class ExamCard extends StatelessWidget {
             Text(
               isPast ? 'Поминат испит' : 'Претстоен испит',
               style: TextStyle(
-                color: isPast ? Colors.grey.shade700 : Colors.blue.shade800,
+                color: isPast ? Colors.red.shade900 : Colors.blue.shade900,
                 fontWeight: FontWeight.bold,
               ),
             ),
